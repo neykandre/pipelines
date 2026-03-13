@@ -1,0 +1,7 @@
+format,writer_tag,status,elapsed_sec,error
+delta,writer_A,failed,,cannot access local variable 'Path' where it is not associated with a value
+delta,writer_B,failed,,An error occurred while calling o89.execute
+hudi,writer_A,failed,,cannot access local variable 'Path' where it is not associated with a value
+hudi,writer_B,failed,,An error occurred while calling o99.save
+iceberg,writer_A,failed,,An error occurred while calling o57.sql
+iceberg,writer_B,failed,,cannot access local variable 'Path' where it is not associated with a value

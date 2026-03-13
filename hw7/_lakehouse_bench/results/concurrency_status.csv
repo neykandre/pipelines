@@ -1,0 +1,4 @@
+format,successful_writers,failed_writers
+delta,0,2
+hudi,0,2
+iceberg,0,2

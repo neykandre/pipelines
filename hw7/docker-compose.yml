@@ -1,0 +1,24 @@
+services:
+  lakehouse:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lakehouse-hw
+    working_dir: /workspace
+    ports:
+      - "8888:8888"
+      - "4040:4040"
+    environment:
+      PYSPARK_PYTHON: python3
+      PYTHONPATH: /workspace
+      SPARK_LOCAL_IP: 127.0.0.1
+    volumes:
+      - ./:/workspace
+      - spark_ivy_cache:/root/.ivy2
+      - spark_tmp:/tmp
+    tty: true
+    stdin_open: true
+
+volumes:
+  spark_ivy_cache:
+  spark_tmp:

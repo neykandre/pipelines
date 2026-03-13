@@ -1,0 +1,8 @@
+{
+  "format": "hudi",
+  "writer_tag": "writer_B",
+  "fraction": 0.5,
+  "status": "success",
+  "elapsed_sec": 350.64764882799864,
+  "error": null
+}

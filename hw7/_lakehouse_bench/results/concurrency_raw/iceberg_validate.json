@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "format": "iceberg",
+  "fraction": 0.5,
+  "final_marker_counts": [
+    {
+      "updated_marker": "writer_A",
+      "count": 5000000
+    }
+  ]
+}

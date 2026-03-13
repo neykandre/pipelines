@@ -1,0 +1,40 @@
+{
+  "format": "delta",
+  "initial_write_sec": 25.85438367899951,
+  "storage_bytes": 854323752,
+  "storage_mb": 814.7466201782227,
+  "read_times_sec": [
+    2.2915360839997447,
+    1.740233000000444,
+    2.343015918000674,
+    1.7073686259991518,
+    1.9362018759984494
+  ],
+  "read_mean_sec": 2.003671100799693,
+  "updates": [
+    {
+      "fraction": 0.1,
+      "fraction_pct": 10,
+      "update_sec": 51.615108857999076,
+      "updated_rows_observed": 1000000
+    },
+    {
+      "fraction": 0.2,
+      "fraction_pct": 20,
+      "update_sec": 61.654680944000575,
+      "updated_rows_observed": 2000000
+    },
+    {
+      "fraction": 0.5,
+      "fraction_pct": 50,
+      "update_sec": 84.49762428899885,
+      "updated_rows_observed": 5000000
+    },
+    {
+      "fraction": 1.0,
+      "fraction_pct": 100,
+      "update_sec": 174.8575976209995,
+      "updated_rows_observed": 10000000
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+format,updated_marker,count
+delta,writer_A,5000000
+iceberg,writer_B,5000000
+hudi,writer_A,5000000

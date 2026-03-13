@@ -1,0 +1,40 @@
+{
+  "format": "hudi",
+  "initial_write_sec": 37.65268943299998,
+  "storage_bytes": 606599748,
+  "storage_mb": 578.4986000061035,
+  "read_times_sec": [
+    1.6223159590008436,
+    1.6300182929990115,
+    1.838926584001456,
+    1.504457667000679,
+    1.5240423340001144
+  ],
+  "read_mean_sec": 1.623952167400421,
+  "updates": [
+    {
+      "fraction": 0.1,
+      "fraction_pct": 10,
+      "update_sec": 71.86168507500042,
+      "updated_rows_observed": 1000000
+    },
+    {
+      "fraction": 0.2,
+      "fraction_pct": 20,
+      "update_sec": 81.72040066199952,
+      "updated_rows_observed": 2000000
+    },
+    {
+      "fraction": 0.5,
+      "fraction_pct": 50,
+      "update_sec": 161.53171599099915,
+      "updated_rows_observed": 5000000
+    },
+    {
+      "fraction": 1.0,
+      "fraction_pct": 100,
+      "update_sec": 625.4448403290007,
+      "updated_rows_observed": 10000000
+    }
+  ]
+}

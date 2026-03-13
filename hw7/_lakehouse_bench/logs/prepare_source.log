@@ -1,0 +1,29 @@
+COMMAND: /usr/local/bin/python /workspace/_lakehouse_bench/helpers/prepare_source.py --n-rows 10000000 --num-partitions 12
+
+STDOUT:
+{"n_rows": 10000000, "num_partitions": 12, "source_path": "/workspace/_lakehouse_bench/generated/source_parquet"}
+
+
+STDERR:
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/03/13 02:37:59 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+[Stage 0:>                                                         (0 + 8) / 12]
+26/03/13 02:38:12 WARN GarbageCollectionMetrics: To enable non-built-in garbage collector(s) List(G1 Concurrent GC), users should configure it(them) to spark.eventLog.gcMetrics.youngGenerationGarbageCollectors or spark.eventLog.gcMetrics.oldGenerationGarbageCollectors
+
+[Stage 0:=============================>                            (6 + 6) / 12]
+
+[Stage 0:=================================>                        (7 + 5) / 12]
+
+[Stage 0:======================================>                   (8 + 4) / 12]
+
+[Stage 0:===============================================>         (10 + 2) / 12]
+
+[Stage 2:>                                                         (0 + 8) / 12]
+
+[Stage 2:======================================>                   (8 + 4) / 12]
+
+[Stage 2:===========================================>              (9 + 3) / 12]
+
+                                                                                

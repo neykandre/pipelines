@@ -1,0 +1,40 @@
+{
+  "format": "iceberg",
+  "initial_write_sec": 54.53616064999915,
+  "storage_bytes": 498518018,
+  "storage_mb": 475.42383003234863,
+  "read_times_sec": [
+    3.4114652930002194,
+    3.2595864180002536,
+    2.9062532100015233,
+    3.4696841260010842,
+    2.9155055430001084
+  ],
+  "read_mean_sec": 3.192498918000638,
+  "updates": [
+    {
+      "fraction": 0.1,
+      "fraction_pct": 10,
+      "update_sec": 41.8250233939998,
+      "updated_rows_observed": 1000000
+    },
+    {
+      "fraction": 0.2,
+      "fraction_pct": 20,
+      "update_sec": 41.85066989400002,
+      "updated_rows_observed": 2000000
+    },
+    {
+      "fraction": 0.5,
+      "fraction_pct": 50,
+      "update_sec": 40.4826864350016,
+      "updated_rows_observed": 5000000
+    },
+    {
+      "fraction": 1.0,
+      "fraction_pct": 100,
+      "update_sec": 72.3371456169989,
+      "updated_rows_observed": 10000000
+    }
+  ]
+}

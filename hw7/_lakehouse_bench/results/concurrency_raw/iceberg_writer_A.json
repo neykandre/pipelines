@@ -1,0 +1,8 @@
+{
+  "format": "iceberg",
+  "writer_tag": "writer_A",
+  "fraction": 0.5,
+  "status": "success",
+  "elapsed_sec": 166.55969591100074,
+  "error": null
+}
